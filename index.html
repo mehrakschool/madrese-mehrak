@@ -1,0 +1,575 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#244b3d">
+  <meta name="description" content="مدرسه مهرک؛ فضایی برای کشف، یادگیری و آفرینش کودکان، والدین و معلمان.">
+  <title>مدرسه مهرک | DISCOVER</title>
+
+  <style>
+    :root {
+      --green: #244b3d;
+      --green-light: #e8eee8;
+      --paper: #f8f6f0;
+      --white: #fffefa;
+      --text: #303b34;
+      --muted: #788078;
+      --gold: #b69a69;
+      --pink: #eadbd5;
+      --line: #e8e5dc;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--text);
+      font-family: Tahoma, Arial, sans-serif;
+      line-height: 2;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1080px, 91%);
+      margin: auto;
+    }
+
+    header {
+      background: var(--white);
+      border-bottom: 1px solid var(--line);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .nav {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand {
+      color: var(--green);
+      font-size: 21px;
+      font-weight: bold;
+      white-space: nowrap;
+    }
+
+    .brand small {
+      display: block;
+      font-size: 10px;
+      letter-spacing: 3px;
+      direction: ltr;
+      text-align: right;
+      color: var(--gold);
+      line-height: 1.5;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 24px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .nav-links a:hover {
+      color: var(--green);
+    }
+
+    .hero {
+      background: var(--green);
+      color: #fffdf6;
+      padding: 85px 20px 90px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before,
+    .hero::after {
+      content: "";
+      position: absolute;
+      width: 220px;
+      height: 220px;
+      border: 1px solid rgba(255,255,255,.12);
+      border-radius: 50%;
+    }
+
+    .hero::before {
+      top: -130px;
+      right: -80px;
+    }
+
+    .hero::after {
+      bottom: -150px;
+      left: -70px;
+    }
+
+    .hero .eyebrow {
+      color: #d7c69f;
+      letter-spacing: 6px;
+      font-size: 13px;
+      direction: ltr;
+    }
+
+    .hero h1 {
+      font-size: clamp(30px, 6vw, 48px);
+      margin: 12px 0;
+      font-weight: 500;
+    }
+
+    .hero p {
+      max-width: 520px;
+      margin: 12px auto 28px;
+      color: #e3e9e2;
+      font-size: 15px;
+    }
+
+    .hero-button {
+      display: inline-block;
+      background: #e8dfc9;
+      color: var(--green);
+      padding: 9px 27px;
+      border-radius: 30px;
+      font-size: 13px;
+      transition: .2s;
+    }
+
+    .hero-button:hover {
+      background: white;
+      transform: translateY(-2px);
+    }
+
+    section {
+      padding: 65px 0;
+    }
+
+    .section-heading {
+      text-align: center;
+      margin-bottom: 35px;
+    }
+
+    .section-heading h2 {
+      color: var(--green);
+      font-size: 25px;
+      font-weight: 500;
+      margin: 0 0 8px;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+      font-size: 13px;
+      margin: 0;
+    }
+
+    .audience-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .audience-card {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 28px 23px;
+      transition: .2s;
+    }
+
+    .audience-card:hover {
+      transform: translateY(-4px);
+      border-color: #b9c9bc;
+    }
+
+    .card-symbol {
+      width: 45px;
+      height: 45px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background: var(--green-light);
+      color: var(--green);
+      font-size: 21px;
+      margin-bottom: 14px;
+    }
+
+    .audience-card:nth-child(2) .card-symbol {
+      background: #f1e8df;
+    }
+
+    .audience-card:nth-child(3) .card-symbol {
+      background: #e8e9ed;
+    }
+
+    .audience-card h3 {
+      color: var(--green);
+      font-size: 19px;
+      margin: 0 0 7px;
+    }
+
+    .audience-card p {
+      color: var(--muted);
+      font-size: 13px;
+      margin: 0 0 18px;
+    }
+
+    .text-link {
+      color: var(--green);
+      font-size: 13px;
+      font-weight: bold;
+    }
+
+    .children-section {
+      background: #eef1eb;
+    }
+
+    .content-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 15px;
+    }
+
+    .content-card {
+      background: var(--white);
+      border: 1px solid #e4e8df;
+      border-radius: 14px;
+      padding: 23px;
+    }
+
+    .content-card h3 {
+      color: var(--green);
+      font-size: 17px;
+      margin: 0 0 5px;
+    }
+
+    .content-card p {
+      color: var(--muted);
+      font-size: 13px;
+      margin: 0;
+    }
+
+    .content-card .number {
+      color: var(--gold);
+      font-size: 12px;
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    .info-section {
+      padding-top: 55px;
+      padding-bottom: 55px;
+    }
+
+    .info-panel {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 30px;
+      display: grid;
+      grid-template-columns: 1.5fr 1fr;
+      gap: 25px;
+      align-items: center;
+    }
+
+    .info-panel h2 {
+      color: var(--green);
+      font-size: 22px;
+      font-weight: 500;
+      margin: 0 0 8px;
+    }
+
+    .info-panel p {
+      color: var(--muted);
+      font-size: 13px;
+      margin: 0;
+    }
+
+    .club {
+      background: var(--green-light);
+      border-radius: 13px;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .club strong {
+      color: var(--green);
+      display: block;
+      font-size: 17px;
+    }
+
+    .club span {
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    footer {
+      background: #203f34;
+      color: #e7ece5;
+      padding: 28px 0;
+      text-align: center;
+      font-size: 12px;
+    }
+
+    footer .footer-brand {
+      font-size: 18px;
+      margin-bottom: 5px;
+    }
+
+    footer p {
+      color: #c4d0c5;
+      margin: 3px 0;
+    }
+
+    @media (max-width: 700px) {
+      .nav {
+        min-height: 68px;
+      }
+
+      .nav-links {
+        gap: 11px;
+        font-size: 11px;
+      }
+
+      .brand {
+        font-size: 17px;
+      }
+
+      .hero {
+        padding: 65px 18px 72px;
+      }
+
+      .audience-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .audience-card {
+        padding: 22px;
+      }
+
+      .content-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .info-panel {
+        grid-template-columns: 1fr;
+        padding: 23px;
+      }
+
+      section {
+        padding: 48px 0;
+      }
+    }
+
+    @media (max-width: 380px) {
+      .nav-links {
+        gap: 7px;
+        font-size: 10px;
+      }
+
+      .brand {
+        font-size: 15px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#home">
+        مدرسه مهرک
+        <small>DISCOVER</small>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#children">کودکان</a>
+        <a href="#parents">والدین</a>
+        <a href="#teachers">معلمان</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="eyebrow">DISCOVER</div>
+        <h1>مدرسه مهرک</h1>
+        <p>
+          جایی برای کشف، تجربه، یادگیری و آفرینش؛
+          برای کودکانی که جهان را به شیوه خودشان می‌شناسند.
+        </p>
+        <a class="hero-button" href="#spaces">ورود به دنیای مهرک</a>
+      </div>
+    </section>
+
+    <section id="spaces">
+      <div class="container">
+        <div class="section-heading">
+          <h2>از کجا شروع کنیم؟</h2>
+          <p>مسیر مورد نظرت را انتخاب کن.</p>
+        </div>
+
+        <div class="audience-grid">
+
+          <article class="audience-card" id="children">
+            <div class="card-symbol">✳</div>
+            <h3>دنیای کودکان</h3>
+            <p>
+              بازی کن، تجربه کن، یاد بگیر و چیزهای تازه بساز.
+            </p>
+            <a class="text-link" href="#children-content">کشف دنیای کودکان ←</a>
+          </article>
+
+          <article class="audience-card" id="parents">
+            <div class="card-symbol">❀</div>
+            <h3>همراهی والدین</h3>
+            <p>
+              برای شناخت بهتر کودک و همراهی با مسیر رشد و یادگیری او.
+            </p>
+            <a class="text-link" href="#parents-content">ورود به فضای والدین ←</a>
+          </article>
+
+          <article class="audience-card" id="teachers">
+            <div class="card-symbol">✎</div>
+            <h3>کارگاه معلمان</h3>
+            <p>
+              برای طراحی تجربه‌های یادگیری و استفاده از ابزارهای آموزشی.
+            </p>
+            <a class="text-link" href="#teachers-content">ورود به فضای معلمان ←</a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="children-section" id="children-content">
+      <div class="container">
+        <div class="section-heading">
+          <h2>دنیای کودکان</h2>
+          <p>چهار مسیر برای یادگیری، تخیل و خلاقیت</p>
+        </div>
+
+        <div class="content-grid">
+
+          <article class="content-card">
+            <span class="number">مسیر ۰۱</span>
+            <h3>آزمایشگاه یادگیری</h3>
+            <p>
+              فعالیت‌های تعاملی، بازی‌ها، شبیه‌سازی‌ها و تمرین‌های
+              ریاضی، فارسی، علوم و مطالعات اجتماعی.
+            </p>
+          </article>
+
+          <article class="content-card">
+            <span class="number">مسیر ۰۲</span>
+            <h3>قصه</h3>
+            <p>
+              داستان‌های خواندنی و شنیدنی، قصه‌های تعاملی
+              و فعالیت‌های مربوط به روایت و تخیل.
+            </p>
+          </article>
+
+          <article class="content-card">
+            <span class="number">مسیر ۰۳</span>
+            <h3>گالری مهرک</h3>
+            <p>
+              نمایش نقاشی‌ها، داستان‌ها، کاردستی‌ها
+              و آفرینش‌های کودکان.
+            </p>
+          </article>
+
+          <article class="content-card">
+            <span class="number">مسیر ۰۴</span>
+            <h3>مهارت‌های زندگی</h3>
+            <p>
+              خودشناسی، استقلال، شناخت هیجان‌ها، ارتباط،
+              همدلی، تفکر، حل مسئله و تاب‌آوری.
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="info-section" id="parents-content">
+      <div class="container">
+        <div class="info-panel">
+          <div>
+            <h2>همراهی والدین</h2>
+            <p>
+              آشنایی با رشد و تحول کودک، حمایت از یادگیری در خانه،
+              رابطه والد و کودک و پرورش مهارت‌های زندگی.
+            </p>
+          </div>
+          <div class="club">
+            <strong>رشد کودک، همراهی آگاهانه</strong>
+            <span>دانستن، دیدن و همراه شدن</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="info-section" id="teachers-content">
+      <div class="container">
+        <div class="info-panel">
+          <div>
+            <h2>کارگاه معلمان</h2>
+            <p>
+              منابع تدریس، کاربرگ‌ها، طراحی درس، انیمیشن‌های آموزشی،
+              روبریک‌ها، تأمل در تدریس و ابزارهای هوشمند.
+            </p>
+          </div>
+          <div class="club">
+            <strong>برای تجربه‌های بهتر یادگیری</strong>
+            <span>طراحی، اجرا و بازاندیشی</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="info-section" id="club">
+      <div class="container">
+        <div class="info-panel">
+          <div>
+            <h2>باشگاه مهرک</h2>
+            <p>
+              بخشی از محتوای مهرک رایگان و در دسترس همه است.
+              محتوای ویژه نیز از طریق یک اشتراک یکپارچه
+              برای کودکان، والدین و معلمان ارائه خواهد شد.
+            </p>
+          </div>
+          <div class="club">
+            <strong>یک عضویت، سه فضای یادگیری</strong>
+            <span>باشگاه مهرک؛ در مسیر کشف و رشد</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-brand">مدرسه مهرک</div>
+      <p>DISCOVER</p>
+      <p>فضایی برای کشف، یادگیری و آفرینش</p>
+    </div>
+  </footer>
+
+</body>
+</html>
