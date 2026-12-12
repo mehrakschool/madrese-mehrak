@@ -1,0 +1,176 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#244b3d">
+  <title>دنیای کودکان | مدرسه مهرک</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #f8f6f0;
+      color: #303b34;
+      font-family: Tahoma, Arial, sans-serif;
+      line-height: 2;
+    }
+    a { text-decoration: none; color: inherit; }
+    .container { width: min(900px, 91%); margin: auto; }
+    header {
+      background: #fffefa;
+      border-bottom: 1px solid #e8e5dc;
+      padding: 17px 0;
+    }
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .brand { color: #244b3d; font-weight: bold; }
+    .brand small {
+      display: block;
+      font-size: 10px;
+      letter-spacing: 3px;
+      direction: ltr;
+    }
+    .back { font-size: 12px; color: #788078; }
+    .hero {
+      background: #244b3d;
+      color: white;
+      text-align: center;
+      padding: 65px 20px;
+    }
+    .hero small { color: #d7c69f; letter-spacing: 3px; }
+    h1 { font-size: 32px; font-weight: 500; margin: 8px 0; }
+    .hero p {
+      max-width: 500px;
+      margin: auto;
+      color: #e3e9e2;
+      font-size: 14px;
+    }
+    main { padding: 45px 0 65px; }
+    .intro { text-align: center; margin-bottom: 30px; }
+    .intro h2 { color: #244b3d; font-weight: 500; font-size: 22px; }
+    .intro p { color: #788078; font-size: 13px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+    .card {
+      background: #fffefa;
+      border: 1px solid #e8e5dc;
+      border-radius: 15px;
+      padding: 25px;
+      transition: .2s;
+    }
+    .card:hover { transform: translateY(-3px); }
+    .number { color: #b69a69; font-size: 12px; }
+    h3 { color: #244b3d; font-size: 18px; margin: 8px 0; }
+    .card p { color: #788078; font-size: 13px; margin: 0; }
+    .note {
+      margin-top: 30px;
+      padding: 22px;
+      background: #e8eee8;
+      border-radius: 14px;
+      color: #244b3d;
+      font-size: 13px;
+      text-align: center;
+    }
+    footer {
+      background: #203f34;
+      color: #e7ece5;
+      padding: 23px;
+      text-align: center;
+      font-size: 12px;
+    }
+    @media(max-width:600px) {
+      .grid { grid-template-columns: 1fr; }
+      h1 { font-size: 27px; }
+      .card { padding: 21px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <a class="brand" href="../index.html">
+      مدرسه مهرک
+      <small>DISCOVER</small>
+    </a>
+    <a class="back" href="../index.html">← بازگشت به خانه مهرک</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <small>DISCOVER · EXPLORE · CREATE</small>
+    <h1>دنیای کودکان</h1>
+    <p>
+      اینجا می‌توانی تجربه کنی، سؤال بپرسی،
+      قصه بخوانی و چیزهای تازه بیافرینی.
+    </p>
+  </div>
+</section>
+
+<main class="container">
+  <div class="intro">
+    <h2>کدام مسیر را انتخاب می‌کنی؟</h2>
+    <p>هر کشف تازه، با یک قدم کوچک آغاز می‌شود.</p>
+  </div>
+
+  <div class="grid">
+
+    <article class="card">
+      <span class="number">مسیر ۰۱</span>
+      <h3>آزمایشگاه یادگیری</h3>
+      <p>
+        بازی‌ها، انیمیشن‌ها، شبیه‌سازی‌ها و
+        فعالیت‌های تعاملی برای یادگیری درس‌ها.
+      </p>
+    </article>
+
+    <article class="card">
+      <span class="number">مسیر ۰۲</span>
+      <h3>قصه</h3>
+      <p>
+        داستان‌های خواندنی و شنیدنی،
+        قصه‌های تعاملی و جهان خیال.
+      </p>
+    </article>
+
+    <article class="card">
+      <span class="number">مسیر ۰۳</span>
+      <h3>گالری مهرک</h3>
+      <p>
+        جایی برای دیدن نقاشی‌ها، داستان‌ها،
+        دست‌ساخته‌ها و آثار کودکان.
+      </p>
+    </article>
+
+    <article class="card">
+      <span class="number">مسیر ۰۴</span>
+      <h3>مهارت‌های زندگی</h3>
+      <p>
+        شناخت خود، استقلال، هیجان‌ها،
+        دوستی، تفکر، تصمیم‌گیری و تاب‌آوری.
+      </p>
+    </article>
+
+  </div>
+
+  <div class="note">
+    در مهرک قرار نیست فقط پاسخ‌ها را پیدا کنی؛
+    می‌توانی سؤال بسازی، تجربه کنی و راه خودت را کشف کنی.
+  </div>
+</main>
+
+<footer>
+  مدرسه مهرک · DISCOVER
+</footer>
+
+</body>
+</html>
